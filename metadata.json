@@ -1,0 +1,7 @@
+{
+  "name": "EcoCycle - Sustainable Future",
+  "description": "A professional waste recycling platform with AI-powered waste identification, impact tracking, and multilingual support (Arabic/French).",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
